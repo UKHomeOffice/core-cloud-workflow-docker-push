@@ -15,7 +15,7 @@ The directories:
 
 contain docker code that:
 
-* violate will fail on running tests
+* fail to push images
 
 These files are required to:
 
