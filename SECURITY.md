@@ -1,7 +1,7 @@
 # Security Policy
 
 ## Overview
-This repository forms part of the UK Home Office Core Cloud Platform’s shared GitHub Actions tooling. It contains a reusable docker build composite GitHub Action used across the platform to maintain docker code.
+This repository forms part of the UK Home Office Core Cloud Platform’s shared GitHub Actions tooling. It contains a reusable docker push composite GitHub Action used across the platform to maintain docker code.
 
 Because of its purpose, the repository includes **intentionally invalid Docker code** for testing, validation, and demonstration.
 
